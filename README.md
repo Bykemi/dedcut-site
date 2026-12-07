@@ -8,6 +8,7 @@ d'écran, live, retouche photo et musique, avec un assistant IA. Tout se passe s
 - Télécharger DedCut : https://github.com/Bykemi/DedCut-mises-a-jour/releases/latest
 - Tutoriels : https://dedcut.com/tutos.html
 - Signaler un bug : dans DedCut, clique sur la pastille « bêta » (ou Menu > Signaler un bug), ou écris à bugs@dedcut.com
+- Sécurité du site (à garder quand les pages sont refaites) : voir `SECURITE.md`
 
 ---
 
